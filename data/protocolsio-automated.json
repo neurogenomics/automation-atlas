@@ -1,0 +1,4 @@
+{
+ "about": "protocols.io protocols whose own authors say how they automated them (#322). ref: the protocols.io DOI suffix or URI; platform: as the source names it; handler: the catalogue handler id when it is in the catalogue; how and tricks: in our own words, from the source at url. Used only by scripts/protocolsio-report.mjs to set the planner beside the authors; never a capability or a ranking input.",
+ "protocols": []
+}
